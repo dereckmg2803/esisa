@@ -187,7 +187,7 @@ PRODUCTS: List[Product] = [
         price=45.00,
         original_price=60.00,
         category="accesorios",
-        images=["https://images.unsplash.com/photo-1582966772680-860e372bb558?w=600"],
+        images=["https://images.unsplash.com/photo-1589810635657-232948472d98?w=600"],
         colors=["Multicolor", "Rojo/Amarillo", "Verde/Dorado"],
         badge="Popular",
         featured=True
@@ -201,7 +201,7 @@ PRODUCTS: List[Product] = [
         description_en="Handcrafted macaw-shaped earrings. Handmade with natural materials.",
         price=28.00,
         category="accesorios",
-        images=["https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600"],
+        images=["https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600"],
         colors=["Rojo/Azul", "Verde/Amarillo"],
         featured=False
     ),
@@ -214,7 +214,7 @@ PRODUCTS: List[Product] = [
         description_en="Necklace with Colombian flag colors. National pride in every detail.",
         price=32.00,
         category="accesorios",
-        images=["https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600"],
+        images=["https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600"],
         colors=["Amarillo/Azul/Rojo"],
         featured=False
     ),
@@ -229,7 +229,7 @@ PRODUCTS: List[Product] = [
         price=120.00,
         original_price=150.00,
         category="bolsos",
-        images=["https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600"],
+        images=["https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"],
         colors=["Multicolor"],
         badge="Artesanal",
         featured=True
@@ -244,7 +244,7 @@ PRODUCTS: List[Product] = [
         price=75.00,
         original_price=95.00,
         category="bolsos",
-        images=["https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"],
+        images=["https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600"],
         colors=["Amarillo/Azul/Rojo"],
         badge="Nuevo",
         featured=True
@@ -258,7 +258,7 @@ PRODUCTS: List[Product] = [
         description_en="Backpack with tropical flower prints and Colombian Caribbean elements.",
         price=85.00,
         category="bolsos",
-        images=["https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"],
+        images=["https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600"],
         colors=["Multicolor"],
         featured=False
     ),
