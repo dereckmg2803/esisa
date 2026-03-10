@@ -1,34 +1,203 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Glenia y Macondo - Caribbean E-Commerce Styles */
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    min-height: 85vh;
+    background: linear-gradient(135deg, #006D77 0%, #83C5BE 50%, #E9C46A 100%);
+    overflow: hidden;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.hero-pattern {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(217, 78, 54, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(233, 196, 106, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(0, 109, 119, 0.2) 0%, transparent 40%);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
+/* Category Cards */
+.category-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.category-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.7) 100%);
+    z-index: 1;
+}
+
+.category-card:hover {
+    transform: scale(1.02);
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-card img {
+    transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Badge Styles */
+.badge-nuevo {
+    background: linear-gradient(135deg, #006D77, #83C5BE);
+}
+
+.badge-oferta {
+    background: linear-gradient(135deg, #D94E36, #F4A261);
+}
+
+.badge-destacado {
+    background: linear-gradient(135deg, #E9C46A, #F4A261);
+    color: #1a1a1a;
+}
+
+.badge-popular {
+    background: linear-gradient(135deg, #264653, #2A9D8F);
+}
+
+.badge-artesanal {
+    background: linear-gradient(135deg, #9B2335, #D94E36);
+}
+
+.badge-clasico {
+    background: linear-gradient(135deg, #1D3557, #457B9D);
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    font-size: calc(10px + 2vmin);
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.5);
+}
+
+/* Cultural decorative elements */
+.vueltiao-pattern {
+    background-image: repeating-linear-gradient(
+        45deg,
+        #1a1a1a 0px,
+        #1a1a1a 2px,
+        transparent 2px,
+        transparent 8px
+    );
+}
+
+/* Price styles */
+.price-original {
+    text-decoration: line-through;
+    color: hsl(var(--muted-foreground));
+}
+
+.price-current {
+    color: hsl(var(--primary));
+    font-weight: 700;
+}
+
+/* Cart badge */
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    min-width: 20px;
+    height: 20px;
+    background: hsl(var(--primary));
     color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
 }
 
-.App-link {
-    color: #61dafb;
+/* Navigation active state */
+.nav-link-active {
+    color: hsl(var(--primary));
+    border-bottom: 2px solid hsl(var(--primary));
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Footer tropical pattern */
+.footer-pattern {
+    background: 
+        linear-gradient(180deg, transparent 0%, rgba(0, 109, 119, 0.95) 20%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Responsive image container */
+.img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Loading skeleton */
+.skeleton {
+    background: linear-gradient(90deg, hsl(var(--muted)) 25%, hsl(var(--background)) 50%, hsl(var(--muted)) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+/* Input focus styles */
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: hsl(var(--primary));
+}
+
+/* Button Caribbean style */
+.btn-caribbean {
+    background: linear-gradient(135deg, hsl(var(--primary)), #F4A261);
+    color: white;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 9999px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(217, 78, 54, 0.3);
+}
+
+.btn-caribbean:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(217, 78, 54, 0.4);
+}
+
+.btn-teal {
+    background: linear-gradient(135deg, hsl(var(--secondary)), #83C5BE);
+    color: white;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 9999px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 109, 119, 0.3);
+}
+
+.btn-teal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 109, 119, 0.4);
 }
