@@ -1,7 +1,7 @@
 # Glenia y Macondo - PRD
 
 ## Problema Original
-Catálogo digital de productos tipo e-commerce para un emprendimiento de moda y artesanía colombiana ("Glenia y Macondo") ubicado en Australia para la comunidad latina.
+Catálogo digital de productos tipo e-commerce para un emprendimiento de moda y artesanía colombiana ("Glenia y Macondo") ubicado en Australia para la comunidad latina. Diseño inspirado en la cultura caribeña colombiana con estética artesanal.
 
 ## User Personas
 1. **Comunidad Latina en Australia** - Buscan productos que les recuerden su cultura colombiana
@@ -16,8 +16,22 @@ Catálogo digital de productos tipo e-commerce para un emprendimiento de moda y 
 - Bilingüe (Español/Inglés)
 - Moneda en AUD (Dólares Australianos)
 - Formulario de contacto
+- Diseño tropical/artesanal con identidad colombiana
 
-## Lo Implementado (Enero 2026)
+## Lo Implementado (Marzo 2026)
+
+### Diseño Visual
+- ✅ Logo del guacamayo colorido
+- ✅ Hero con gradiente tropical y efecto de desvanecimiento
+- ✅ Flores del Caribe decorativas (esquinas, divisores)
+- ✅ Palmeras estilizadas en el fondo
+- ✅ Divisores con emojis tropicales animados (🌺🦜🌴🌸🌻🦋)
+- ✅ Franja de la bandera colombiana (amarillo, azul, rojo)
+- ✅ Expresiones costeñas flotantes (¡Eche!, ¡Apué!, ¡Añoñi!, ¡Sisa!)
+- ✅ Fondo artesanal con textura vueltiao
+- ✅ Bordes de tarjetas con gradiente tricolor
+- ✅ Paleta: Terracota (#D94E36), Teal (#006D77), Amarillo (#E9C46A)
+- ✅ Tipografías: Syne (headings), Manrope (body), Caveat (expresiones)
 
 ### Backend (FastAPI)
 - ✅ API endpoints: /api/categories, /api/products, /api/products/{slug}
@@ -27,7 +41,7 @@ Catálogo digital de productos tipo e-commerce para un emprendimiento de moda y 
 - ✅ Formulario de contacto guardado en MongoDB
 
 ### Frontend (React)
-- ✅ Homepage con hero, categorías y productos destacados
+- ✅ Homepage con hero tropical, categorías y productos destacados
 - ✅ Catálogo con filtros por categoría
 - ✅ Página de detalle de producto con URL amigable
 - ✅ Carrito de compras con persistencia (localStorage)
@@ -36,10 +50,8 @@ Catálogo digital de productos tipo e-commerce para un emprendimiento de moda y 
 - ✅ Icono de Instagram
 - ✅ Botón flotante de WhatsApp
 - ✅ Formulario de contacto
-- ✅ Footer con información de marca
+- ✅ Footer con logo, bandera colombiana, expresiones costeñas
 - ✅ Diseño responsivo mobile-first
-- ✅ Tipografías: Syne (headings), Manrope (body), Caveat (accent)
-- ✅ Paleta: Terracota (#D94E36), Teal (#006D77), Amarillo (#E9C46A)
 
 ## Backlog Priorizado
 
@@ -49,22 +61,22 @@ Catálogo digital de productos tipo e-commerce para un emprendimiento de moda y 
 ### P1 (Alto)
 - Panel de administración para gestionar productos
 - Conexión con base de datos para productos (actualmente hardcodeados)
-- SEO metatags dinámicos por producto
+- Añadir imágenes reales de productos
+- Link real de Instagram
 
 ### P2 (Medio)
+- SEO metatags dinámicos por producto
 - Sistema de favoritos/wishlist
 - Búsqueda de productos
 - Filtros avanzados (precio, talla, color)
-- Galería de imágenes múltiples por producto
 
 ### P3 (Bajo)
 - Reviews de productos
-- Integración con redes sociales (compartir productos)
 - Newsletter subscription
-- Blog/artículos sobre cultura colombiana
+- Blog sobre cultura colombiana
 
 ## Próximos Pasos
-1. Crear panel de administración para gestionar productos
-2. Migrar productos a MongoDB
-3. Implementar SEO metatags dinámicos
-4. Añadir más productos reales con imágenes propias
+1. Reemplazar imágenes placeholder con fotos reales de productos
+2. Agregar enlace real de Instagram
+3. Crear panel de administración para gestionar productos
+4. Migrar productos a MongoDB

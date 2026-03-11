@@ -138,7 +138,7 @@ const Header = () => {
                       ? 'bg-gradient-to-r from-[#D94E36]/10 to-[#E9C46A]/10 text-[#D94E36] border-l-4 border-[#D94E36]' 
                       : 'text-stone-700 hover:bg-stone-100'
                   }`}
-                  data-testid={`mobile-nav-link-${link.label.toLowerCase()}`}
+                  data-testid={`mobile-nav-link-${link.to.replace('/', '') || 'inicio'}`}
                 >
                   {link.label}
                 </Link>
