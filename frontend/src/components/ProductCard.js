@@ -60,12 +60,12 @@ const ProductCard = ({ product, index = 0 }) => {
 
   return (
     <div 
-      className={`product-card bg-white rounded-xl overflow-hidden shadow-sm border border-stone-100 animate-fade-in-up stagger-${(index % 4) + 1}`}
+      className={`product-card-artisan group animate-fade-in-up stagger-${(index % 4) + 1}`}
       data-testid={`product-card-${product.id}`}
     >
       <Link to={`/producto/${product.slug}`} className="block">
         {/* Image Container */}
-        <div className="relative aspect-square overflow-hidden bg-stone-100">
+        <div className="relative aspect-square overflow-hidden bg-[#FDF6E3]">
           <img
             src={product.images[0]}
             alt={getProductName(product)}
@@ -75,37 +75,42 @@ const ProductCard = ({ product, index = 0 }) => {
           
           {/* Badge */}
           {product.badge && (
-            <span className={`absolute top-3 left-3 px-3 py-1 text-xs font-semibold text-white rounded-full ${getBadgeClass(product.badge)}`}>
+            <span className={`absolute top-3 left-3 px-3 py-1.5 text-xs font-bold text-white rounded-full shadow-lg ${getBadgeClass(product.badge)}`}>
               {getBadgeText(product.badge)}
             </span>
           )}
 
           {/* Hover Overlay */}
-          <div className="absolute inset-0 bg-black/40 opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
             <Button
               size="sm"
-              className="bg-white text-stone-800 hover:bg-[#D94E36] hover:text-white"
+              className="bg-white text-stone-800 hover:bg-[#E9C46A] hover:text-stone-900 font-semibold shadow-xl"
               data-testid={`view-product-${product.id}`}
             >
               <Eye className="w-4 h-4 mr-1" />
               {t('viewProduct')}
             </Button>
           </div>
+          
+          {/* Decorative corner flower */}
+          <div className="absolute bottom-2 right-2 text-2xl opacity-30 group-hover:opacity-60 transition-opacity">
+            🌺
+          </div>
         </div>
 
         {/* Content */}
-        <div className="p-4">
-          <h3 className="font-syne font-semibold text-stone-800 text-sm md:text-base line-clamp-2 min-h-[2.5rem]">
+        <div className="p-4 bg-gradient-to-b from-white to-[#FFFBF5]">
+          <h3 className="font-syne font-semibold text-stone-800 text-sm md:text-base line-clamp-2 min-h-[2.5rem] group-hover:text-[#006D77] transition-colors">
             {getProductName(product)}
           </h3>
 
           <div className="flex items-center justify-between mt-3">
             <div className="flex items-center gap-2">
-              <span className="font-manrope font-bold text-[#D94E36] text-lg">
+              <span className="font-syne font-bold text-[#D94E36] text-lg">
                 {formatPrice(product.price)}
               </span>
               {product.original_price && (
-                <span className="font-manrope text-sm text-stone-400 line-through">
+                <span className="font-manrope text-xs text-stone-400 line-through">
                   {formatPrice(product.original_price)}
                 </span>
               )}
@@ -115,7 +120,7 @@ const ProductCard = ({ product, index = 0 }) => {
           {/* Quick Add Button */}
           <Button
             onClick={handleAddToCart}
-            className="w-full mt-3 bg-[#006D77] hover:bg-[#005a63] text-white font-manrope text-sm"
+            className="w-full mt-3 bg-[#006D77] hover:bg-[#005a63] text-white font-manrope text-sm rounded-full shadow-md hover:shadow-lg transition-all"
             data-testid={`add-to-cart-${product.id}`}
           >
             <ShoppingCart className="w-4 h-4 mr-2" />
